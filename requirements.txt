@@ -1,0 +1,34 @@
+# Core scientific libraries
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+
+# Deep learning frameworks
+torch
+torchvision
+torchaudio
+
+# Audio processing
+librosa
+SoundFile
+SpeechRecognition
+
+# NLP
+transformers
+datasets
+sentencepiece
+
+# Computer vision utilities
+opencv-python
+
+# Web app framework
+streamlit
+
+# Utility and deployment tools
+pillow
+pyyaml
+
+# Optional (for logging / tracking)
+tensorboard
